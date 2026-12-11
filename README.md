@@ -39,8 +39,8 @@ A label counts whether it points at the input with `for="id"` or wraps it, which
 ## Real output
 
 ```
-$ node audit.mjs https://jamesronaldo4711-pixel.github.io/mawid-booking/
-https://jamesronaldo4711-pixel.github.io/mawid-booking/
+$ node audit.mjs https://eslamkaram-eg.github.io/mawid-booking/
+https://eslamkaram-eg.github.io/mawid-booking/
   12/14 checks passed — 1 critical, 1 warnings
   FAIL  label: Every input needs a label; a placeholder is not a label.
   warn  og: Without og:title and og:image a shared link shows a bare URL.
